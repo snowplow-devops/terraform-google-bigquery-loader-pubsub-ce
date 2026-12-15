@@ -1,3 +1,9 @@
+Version 0.5.2 (2026-12-15)
+--------------------------
+Restrict CI triggers to main and pull requests, and set read-only token permissions
+Bump snowplow-devops/telemetry/snowplow module to 0.6.4
+Bump snowplow-devops/service-ce/google module to 0.2.2
+
 Version 0.5.1 (2026-09-26)
 --------------------------
 Update GitHub Actions to Node 24 and pin to commit SHAs
