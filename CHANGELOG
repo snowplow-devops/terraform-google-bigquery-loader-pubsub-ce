@@ -1,3 +1,9 @@
+Version 0.5.4 (2026-12-16)
+--------------------------
+Add Greptile change management config
+Bump snowplow-devops/telemetry/snowplow module to 0.6.5
+Bump snowplow-devops/service-ce/google module to 0.2.3
+
 Version 0.5.3 (2026-12-16)
 --------------------------
 Fix module_version, which still reported the previous release in 0.5.2
