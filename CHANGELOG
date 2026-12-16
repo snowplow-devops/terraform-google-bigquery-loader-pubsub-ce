@@ -1,3 +1,8 @@
+Version 0.5.3 (2026-12-16)
+--------------------------
+Fix module_version, which still reported the previous release in 0.5.2
+Check module_version matches CHANGELOG in CI
+
 Version 0.5.2 (2026-12-15)
 --------------------------
 Restrict CI triggers to main and pull requests, and set read-only token permissions
