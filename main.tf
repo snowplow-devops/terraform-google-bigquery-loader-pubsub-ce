@@ -233,7 +233,7 @@ locals {
 
 module "service" {
   source  = "snowplow-devops/service-ce/google"
-  version = "0.2.2"
+  version = "0.2.3"
 
   user_supplied_script        = local.startup_script
   name                        = var.name
