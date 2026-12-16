@@ -30,14 +30,14 @@ The BigQuery Loader reads data from a Snowplow Enriched output PubSub topic and 
 # NOTE: Needs to be fed by the enrich module with valid Snowplow Events
 module "enriched_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "enriched-topic"
 }
 
 module "bad_rows_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "bad-rows-topic"
 }
